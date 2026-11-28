@@ -8,19 +8,19 @@
 
 # LunoDB
 
-![LunoDB](https://img.shields.io/badge/version-2.10.1-blue.svg)
+![LunoDB](https://img.shields.io/badge/version-2.11.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
 
 A fast, cross-platform desktop client for 23 kinds of database, with a built-in AI assistant that answers questions straight from your data.
 
 **[Download the latest release](https://github.com/lunodb/lunodb/releases/latest)** · [Docs](https://lunodb.app/docs) · [LunoDB Mobile](#lunodb-mobile)
 
-## What's New in 2.10
+## What's New in 2.11
 
-- Select cells to see their sum, average, min and max, and transpose wide rows
-- Compare query results and database schemas, search every table at once, and tunnel through SSH jump hosts (Pro)
-- **Pro Lifetime:** $25 once, on every computer you own, with every update forever. Earlier one-time licenses are upgraded for free
-- Socket-file connections on MySQL, MariaDB and PostgreSQL
+- See binary data as hex, images and UUIDs, and preview, edit, save or load it
+- A redesigned Connections screen you can open without leaving your workspace
+- Read-only connections on PostgreSQL, CockroachDB, MySQL and MariaDB, enforced by the server
+- Many SQL Server fixes (tables outside dbo, exact dates, DECIMAL and MONEY), and exact BIGINT values on MySQL and MariaDB
 
 See the [release notes](https://github.com/lunodb/lunodb/releases) for every version.
 
