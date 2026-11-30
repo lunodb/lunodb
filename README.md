@@ -8,19 +8,19 @@
 
 # LunoDB
 
-![LunoDB](https://img.shields.io/badge/version-2.11.0-blue.svg)
+![LunoDB](https://img.shields.io/badge/version-2.12.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
 
 A fast, cross-platform desktop client for 23 kinds of database, with a built-in AI assistant that answers questions straight from your data.
 
 **[Download the latest release](https://github.com/lunodb/lunodb/releases/latest)** · [Docs](https://lunodb.app/docs) · [LunoDB Mobile](#lunodb-mobile)
 
-## What's New in 2.11
+## What's New in 2.12
 
-- See binary data as hex, images and UUIDs, and preview, edit, save or load it
-- A redesigned Connections screen you can open without leaving your workspace
-- Read-only connections on PostgreSQL, CockroachDB, MySQL and MariaDB, enforced by the server
-- Many SQL Server fixes (tables outside dbo, exact dates, DECIMAL and MONEY), and exact BIGINT values on MySQL and MariaDB
+- Open a Laravel project's folder and its database connection is set up for you, from `config/database.php` and `.env` (Sail included). Your PHP is never run
+- See your Eloquent models' relationships next to any row and open the related rows in one click, even without foreign keys
+- **File → Laravel Migrations** shows which migrations have run and which are pending, like `php artisan migrate:status`
+- Compare Schemas can save the differences between two databases as a Laravel migration, with a `down()` that undoes it
 
 See the [release notes](https://github.com/lunodb/lunodb/releases) for every version.
 
