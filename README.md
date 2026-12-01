@@ -8,19 +8,19 @@
 
 # LunoDB
 
-![LunoDB](https://img.shields.io/badge/version-2.12.0-blue.svg)
+![LunoDB](https://img.shields.io/badge/version-2.13.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
 
-A fast, cross-platform desktop client for 23 kinds of database, with a built-in AI assistant that answers questions straight from your data.
+A fast, cross-platform desktop client for 24 kinds of database, with a built-in AI assistant that answers questions straight from your data.
 
 **[Download the latest release](https://github.com/lunodb/lunodb/releases/latest)** · [Docs](https://lunodb.app/docs) · [LunoDB Mobile](#lunodb-mobile)
 
-## What's New in 2.12
+## What's New in 2.13
 
-- Open a Laravel project's folder and its database connection is set up for you, from `config/database.php` and `.env` (Sail included). Your PHP is never run
-- See your Eloquent models' relationships next to any row and open the related rows in one click, even without foreign keys
-- **File → Laravel Migrations** shows which migrations have run and which are pending, like `php artisan migrate:status`
-- Compare Schemas can save the differences between two databases as a Laravel migration, with a `down()` that undoes it
+- Connect to **Cloudflare D1**: paste the database's page from the Cloudflare dashboard and add an API token with D1 Edit
+- Or open the local D1 copy from your Wrangler project (`wrangler.toml`, `wrangler.json` or `wrangler.jsonc`), the one `wrangler dev` uses
+- Laravel projects that connect through a local socket (`DB_SOCKET`, or a socket folder as `DB_HOST` on PostgreSQL) now connect through it
+- Turso tables show their column types, and socket connections show as `user@/path/to/mysql.sock`
 
 See the [release notes](https://github.com/lunodb/lunodb/releases) for every version.
 
@@ -48,7 +48,7 @@ LunoDB updates itself after installing, so `brew upgrade` leaves it alone unless
 
 ## Supported Databases
 
-MySQL · MariaDB · PostgreSQL · SQLite · SQL Server · Oracle · MongoDB · Redis · Turso · ClickHouse · DuckDB · Cassandra · Elasticsearch · Cloud Firestore · Firebase Realtime Database · BigQuery · Snowflake
+MySQL · MariaDB · PostgreSQL · SQLite · SQL Server · Oracle · MongoDB · Redis · Turso · Cloudflare D1 · ClickHouse · DuckDB · Cassandra · Elasticsearch · Cloud Firestore · Firebase Realtime Database · BigQuery · Snowflake
 
 Plus dedicated entries for Supabase, Neon, CockroachDB, Amazon Redshift, Valkey and OpenSearch.
 
