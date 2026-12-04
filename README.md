@@ -8,19 +8,19 @@
 
 # LunoDB
 
-![LunoDB](https://img.shields.io/badge/version-2.13.0-blue.svg)
+![LunoDB](https://img.shields.io/badge/version-2.14.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
 
 A fast, cross-platform desktop client for 24 kinds of database, with a built-in AI assistant that answers questions straight from your data.
 
 **[Download the latest release](https://github.com/lunodb/lunodb/releases/latest)** · [Docs](https://lunodb.app/docs) · [LunoDB Mobile](#lunodb-mobile)
 
-## What's New in 2.13
+## What's New in 2.14
 
-- Connect to **Cloudflare D1**: paste the database's page from the Cloudflare dashboard and add an API token with D1 Edit
-- Or open the local D1 copy from your Wrangler project (`wrangler.toml`, `wrangler.json` or `wrangler.jsonc`), the one `wrangler dev` uses
-- Laravel projects that connect through a local socket (`DB_SOCKET`, or a socket folder as `DB_HOST` on PostgreSQL) now connect through it
-- Turso tables show their column types, and socket connections show as `user@/path/to/mysql.sock`
+- **Users, redesigned:** give Read only, Read & write or Schema owner access on chosen databases, see the statements first, create users with a generated password, lock accounts and edit PostgreSQL roles
+- **Processes, redesigned:** see what's running, filter and group it, and cancel just the statement or end the connection
+- **Databases, redesigned:** every database's size at a glance, details for each one, and a drop that asks you to type the name
+- Database privileges now save correctly, and names with quotes work on every engine
 
 See the [release notes](https://github.com/lunodb/lunodb/releases) for every version.
 
