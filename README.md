@@ -8,19 +8,19 @@
 
 # LunoDB
 
-![LunoDB](https://img.shields.io/badge/version-2.15.0-blue.svg)
+![LunoDB](https://img.shields.io/badge/version-2.16.1-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
 
 A fast, cross-platform desktop client for 24 kinds of database, with a built-in AI assistant that answers questions straight from your data.
 
 **[Download the latest release](https://github.com/lunodb/lunodb/releases/latest)** · [Docs](https://lunodb.app/docs) · [LunoDB Mobile](#lunodb-mobile)
 
-## What's New in 2.15
+## What's New in 2.16
 
-- **One look across the app:** every screen uses the same buttons, lists, badges and panels, and dialogs open in the middle of the window over a simple dimmed background
-- **A new Create Table:** one row per column, `created_at` and `updated_at` in one click, columns you can move, and the SQL to copy
-- **All Connections from anywhere:** File → All Connections (⇧⌘C / Ctrl+Shift+C) opens the Connections screen over your workspace
-- **Straight back to work after a restart:** the workspace opens as soon as your connection is back, and the rest finish in the sidebar
+- **LunoDB in your language:** English (US), English (UK), Deutsch, Español, Français and 日本語, following your computer's language or **Settings → General → Language**, menu bar included
+- **The AI answers in your language too (2.16.1):** chat replies, answer cards and the explanations from Generate SQL, AI filters, Graph suggestions, Data Insights and Query Optimization, with SQL and table and column names left as they are
+- **Copy from read-only cells (2.16.1):** on a read-only connection or while rows are cached, double-click a cell to select and copy its text
+- **Your data stays as it is:** table and column names, values, SQL and server errors are never translated
 
 See the [release notes](https://github.com/lunodb/lunodb/releases) for every version.
 
