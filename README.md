@@ -8,19 +8,21 @@
 
 # LunoDB
 
-![LunoDB](https://img.shields.io/badge/version-2.16.1-blue.svg)
+![LunoDB](https://img.shields.io/badge/version-2.17.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
 
 A fast, cross-platform desktop client for 24 kinds of database, with a built-in AI assistant that answers questions straight from your data.
 
 **[Download the latest release](https://github.com/lunodb/lunodb/releases/latest)** · [Docs](https://lunodb.app/docs) · [LunoDB Mobile](#lunodb-mobile)
 
-## What's New in 2.16
+## What's New in 2.17
 
-- **LunoDB in your language:** English (US), English (UK), Deutsch, Español, Français and 日本語, following your computer's language or **Settings → General → Language**, menu bar included
-- **The AI answers in your language too (2.16.1):** chat replies, answer cards and the explanations from Generate SQL, AI filters, Graph suggestions, Data Insights and Query Optimization, with SQL and table and column names left as they are
-- **Copy from read-only cells (2.16.1):** on a read-only connection or while rows are cached, double-click a cell to select and copy its text
-- **Your data stays as it is:** table and column names, values, SQL and server errors are never translated
+- **Ollama models in Settings:** Settings → AI → Ollama lists the models on your Ollama server with their size, family, parameters and quantization. Pick the one LunoDB uses, download new ones by name from ollama.com/library (like `llama3.2` or `qwen2.5-coder:7b`), and remove the ones you don't need
+- **More compact Settings:** General is about a quarter shorter and AI a fifth, and Recent releases opens to a list of versions
+- **A calmer start:** while last session reopens, the window is laid out like the workspace it opens, so nothing jumps
+- **A tidier AI message box:** the bar under it fits narrow panels in the assistant, Write with AI and the other AI panels
+
+Ollama cloud models you haven't added to Ollama no longer appear on their own; add one, like `gpt-oss:120b-cloud`, with **Download a model**.
 
 See the [release notes](https://github.com/lunodb/lunodb/releases) for every version.
 
