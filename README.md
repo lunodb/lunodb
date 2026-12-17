@@ -8,7 +8,7 @@
 
 # LunoDB
 
-![LunoDB](https://img.shields.io/badge/version-2.17.0-blue.svg)
+![LunoDB](https://img.shields.io/badge/version-2.17.2-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
 
 A fast, cross-platform desktop client for 24 kinds of database, with a built-in AI assistant that answers questions straight from your data.
@@ -21,6 +21,7 @@ A fast, cross-platform desktop client for 24 kinds of database, with a built-in 
 - **More compact Settings:** General is about a quarter shorter and AI a fifth, and Recent releases opens to a list of versions
 - **A calmer start:** while last session reopens, the window is laid out like the workspace it opens, so nothing jumps
 - **A tidier AI message box:** the bar under it fits narrow panels in the assistant, Write with AI and the other AI panels
+- **Disconnect as soon as an import or export finishes (2.17.2):** Disconnect all, disconnect and switch no longer keep saying "Please wait" after it's done, and they wait while any import or export, File → Import Data included, is still running
 
 Ollama cloud models you haven't added to Ollama no longer appear on their own; add one, like `gpt-oss:120b-cloud`, with **Download a model**.
 
