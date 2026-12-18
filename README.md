@@ -8,22 +8,19 @@
 
 # LunoDB
 
-![LunoDB](https://img.shields.io/badge/version-2.17.2-blue.svg)
+![LunoDB](https://img.shields.io/badge/version-2.18.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
 
 A fast, cross-platform desktop client for 24 kinds of database, with a built-in AI assistant that answers questions straight from your data.
 
 **[Download the latest release](https://github.com/lunodb/lunodb/releases/latest)** · [Docs](https://lunodb.app/docs) · [LunoDB Mobile](#lunodb-mobile)
 
-## What's New in 2.17
+## What's New in 2.18
 
-- **Ollama models in Settings:** Settings → AI → Ollama lists the models on your Ollama server with their size, family, parameters and quantization. Pick the one LunoDB uses, download new ones by name from ollama.com/library (like `llama3.2` or `qwen2.5-coder:7b`), and remove the ones you don't need
-- **More compact Settings:** General is about a quarter shorter and AI a fifth, and Recent releases opens to a list of versions
-- **A calmer start:** while last session reopens, the window is laid out like the workspace it opens, so nothing jumps
-- **A tidier AI message box:** the bar under it fits narrow panels in the assistant, Write with AI and the other AI panels
-- **Disconnect as soon as an import or export finishes (2.17.2):** Disconnect all, disconnect and switch no longer keep saying "Please wait" after it's done, and they wait while any import or export, File → Import Data included, is still running
-
-Ollama cloud models you haven't added to Ollama no longer appear on their own; add one, like `gpt-oss:120b-cloud`, with **Download a model**.
+- **Time left on imports:** importing a SQL file shows about how long it has left beside its progress, the way a database export does, and in the corner card when you minimize it with **Keep working**. It follows the import's pace, so it settles within moments, and works for command-line imports, LunoDB's own imports and .gz files. **Import Data** (CSV, Excel and JSON) shows the time left for its rows too
+- **.gz files import straight away:** a .gz dump is unpacked as it imports, so the first rows go in at once, nothing extra is written to disk, and it's one progress bar from start to finish
+- **Keep working at full speed:** a minimized import now runs as fast as one you're watching (it used to run many times slower)
+- **Text comes through whole:** characters such as é, ü or 日 in SQL files over 10 MB no longer import as two � symbols
 
 See the [release notes](https://github.com/lunodb/lunodb/releases) for every version.
 
