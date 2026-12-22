@@ -8,19 +8,24 @@
 
 # LunoDB
 
-![LunoDB](https://img.shields.io/badge/version-2.18.0-blue.svg)
+![LunoDB](https://img.shields.io/badge/version-2.19.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
 
 A fast, cross-platform desktop client for 24 kinds of database, with a built-in AI assistant that answers questions straight from your data.
 
 **[Download the latest release](https://github.com/lunodb/lunodb/releases/latest)** · [Docs](https://lunodb.app/docs) · [LunoDB Mobile](#lunodb-mobile)
 
-## What's New in 2.18
+## What's New in 2.19
 
-- **Time left on imports:** importing a SQL file shows about how long it has left beside its progress, the way a database export does, and in the corner card when you minimize it with **Keep working**. It follows the import's pace, so it settles within moments, and works for command-line imports, LunoDB's own imports and .gz files. **Import Data** (CSV, Excel and JSON) shows the time left for its rows too
-- **.gz files import straight away:** a .gz dump is unpacked as it imports, so the first rows go in at once, nothing extra is written to disk, and it's one progress bar from start to finish
-- **Keep working at full speed:** a minimized import now runs as fast as one you're watching (it used to run many times slower)
-- **Text comes through whole:** characters such as é, ü or 日 in SQL files over 10 MB no longer import as two � symbols
+Released December 21, 2026
+
+- **Simplified Chinese (简体中文)** - Menus, dialogs, the SQL editor, table views, imports, exports and Settings now support Simplified Chinese. Ask AI also replies and summarizes query results in Chinese. Your SQL, table and column names, and data stay as written.
+- **Language settings** - LunoDB follows your computer’s preferred languages. To switch manually, open **Settings → General → Language**, choose **简体中文**, and click **Restart now**.
+- **Column widths** - The Data grid sizes columns from headers and a sample of rows, up to 260 px. Long values show an ellipsis, and the last column leaves spare space on the right. Drag a column’s right edge to resize it. LunoDB remembers your widths for each table in the workspace.
+- **Wide tables** - On Windows and Linux, the horizontal scrollbar stays above the page controls even with just a few rows. In Data and SQL results, row details show types below field names and wrap long names and types.
+- **Security** - Updated the MySQL, MariaDB and SQL Server drivers with security fixes. **Cancel** now uses your connection’s SSL settings on MySQL and MariaDB, so it works on servers that require SSL.
+
+在 **Settings → General → Language** 中选择 **简体中文**，然后点击 **Restart now**。重启后，LunoDB 将以简体中文显示界面。你的 SQL、表名、列名和数据会保持原样。
 
 See the [release notes](https://github.com/lunodb/lunodb/releases) for every version.
 
@@ -54,11 +59,12 @@ Plus dedicated entries for Supabase, Neon, CockroachDB, Amazon Redshift, Valkey 
 
 ## Features
 
+- **Interface languages** - English (US and UK), German, Spanish, French, Japanese and Simplified Chinese (简体中文)
 - **Connections** - Paste a connection URL, use SSH tunnels and SSL/TLS, group connections in folders, and see every database on a server from one connection
 - **Data grid** - Fast paging through millions of rows, filters in plain words, safe editing that shows the SQL before saving, and exports to CSV, JSON, SQL and Excel
 - **SQL editor** - Schema-aware suggestions, run one statement or the whole script, query history, saved queries and Explain plans
 - **Structure & graphs** - Edit tables, view relationship diagrams, and build charts from your own SQL
-- **AI assistant** - Ask a question and get an answer from a read-only query. Works with OpenAI, Anthropic, Google, Grok, DeepSeek, OpenRouter, or fully on-device with Ollama and Apple Intelligence
+- **AI assistant** - Ask a question and get an answer from a read-only query. Works with OpenAI, Anthropic, Google, Grok, DeepSeek, OpenRouter, custom OpenAI-compatible endpoints, or fully on-device with Ollama and Apple Intelligence
 - **MCP server** - Let Claude Code, Cursor and other AI agents read the connections you share, read-only (Pro)
 - **Safety** - Safe mode for production, passwords stored in your system keychain, and saves that run in a single transaction
 
