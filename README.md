@@ -8,7 +8,7 @@
 
 # LunoDB
 
-![LunoDB](https://img.shields.io/badge/version-2.19.0-blue.svg)
+![LunoDB](https://img.shields.io/badge/version-2.19.1-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
 
 A fast, cross-platform desktop client for 24 kinds of database, with a built-in AI assistant that answers questions straight from your data.
@@ -17,12 +17,14 @@ A fast, cross-platform desktop client for 24 kinds of database, with a built-in 
 
 ## What's New in 2.19
 
-Released December 21, 2026
+Released December 21, 2026 · 2.19.1 on December 22, 2026
 
 - **Simplified Chinese (简体中文)** - Menus, dialogs, the SQL editor, table views, imports, exports and Settings now support Simplified Chinese. Ask AI also replies and summarizes query results in Chinese. Your SQL, table and column names, and data stay as written.
 - **Language settings** - LunoDB follows your computer’s preferred languages. To switch manually, open **Settings → General → Language**, choose **简体中文**, and click **Restart now**.
 - **Column widths** - The Data grid sizes columns from headers and a sample of rows, up to 260 px. Long values show an ellipsis, and the last column leaves spare space on the right. Drag a column’s right edge to resize it. LunoDB remembers your widths for each table in the workspace.
 - **Wide tables** - On Windows and Linux, the horizontal scrollbar stays above the page controls even with just a few rows. In Data and SQL results, row details show types below field names and wrap long names and types.
+- **HTML values (2.19.1)** - Open a value that contains HTML, such as an email body, and choose **HTML** to see it rendered. Scripts, links and forms never run, and images from the web stay off until you click **Load images**.
+- **Long values (2.19.1)** - In Data and SQL results, a long value in the row panel scrolls inside its own box, so the fields below it stay within reach.
 - **Security** - Updated the MySQL, MariaDB and SQL Server drivers with security fixes. **Cancel** now uses your connection’s SSL settings on MySQL and MariaDB, so it works on servers that require SSL.
 
 在 **Settings → General → Language** 中选择 **简体中文**，然后点击 **Restart now**。重启后，LunoDB 将以简体中文显示界面。你的 SQL、表名、列名和数据会保持原样。
