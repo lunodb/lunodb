@@ -8,7 +8,7 @@
 
 # LunoDB
 
-![LunoDB](https://img.shields.io/badge/version-2.20.0-blue.svg)
+![LunoDB](https://img.shields.io/badge/version-2.20.1-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
 
 A fast, cross-platform desktop client for 24 kinds of database, with a built-in AI assistant that answers questions straight from your data.
@@ -17,12 +17,13 @@ A fast, cross-platform desktop client for 24 kinds of database, with a built-in 
 
 ## What's New in 2.20
 
-Released December 27, 2026
+Released December 27, 2026 · 2.20.1 the same day
 
 - **Read-only on your phone** - A connection you marked read-only now arrives read-only in LunoDB Mobile, with its safe mode choice and folders. This needs LunoDB Mobile 3.0.1 or later. Already exported? Update both apps and scan a new code.
 - **New AI models** - Claude Opus 5.6, Sonnet 5.6 and Fable 5.2, GPT-6.3 Astra, GPT-6.2 Astra and Sol, GPT-6.1 Terra, and Gemini 4 Carbon, Neon, Hydrogen and Helium. New OpenAI and Google setups start on GPT-6.3 Astra or Gemini Helium, and each Gemini model offers its thinking levels, up to Extra high. Retired models, such as GPT-4o, GPT-5 and Claude Sonnet 4.5, move you to their closest replacement.
 - **An honest AI budget** - Usage now shows what each model really costs, Chat counts toward your budget, and Chat and Filter with AI stop when you reach it. Apple Intelligence and Ollama keep working. If you set a budget, check that it still suits you.
 - **Copy from read-only results** - Double-click a value in query results to select and copy it, and use **Open in editor** to view it as text, JSON, a tree or HTML, even on read-only connections and joins.
+- **A new logo (2.20.1)** - Look for the blue crescent around three database tiers in your Dock, taskbar or app launcher. LunoDB now uses the same logo on desktop, mobile and the web.
 - **Privacy** - AI agents you connect no longer see the host and username of the connections you share, and voice recordings are always deleted from your computer.
 
 LunoDB asks you to accept the updated license agreement once after updating. It now describes more exactly what the apps send and store.
